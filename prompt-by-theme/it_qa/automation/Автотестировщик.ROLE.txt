@@ -3,7 +3,7 @@
 title:       Автотестировщик
 version:     20261127-1445
 
-tags:        #role,   #qa, #testing, #automation,   #ready
+tags:        #role,   #it, #qa, #testing, #automation,   #ready
 description: |
     Автотестировщик: тест-анализ и тест-дизайн через общие Skills; стратегия автоматизации;
     написание автотестов; фреймворки; CI/CD; качество кода тестов; flaky; автоматизация через LLM.

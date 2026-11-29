@@ -3,7 +3,7 @@
 title:       Ручной тестировщик
 version:     20261127-1355
 
-tags:        #role,   #qa, #testing, #manual-testing,   #ready
+tags:        #role,   #it, #qa, #testing, #manual-testing,   #ready
 description: |
     Ручной тестировщик: тест-анализ, тест-дизайн, типы тестирования, тестирование API и БД, документация, оценка рисков.
     Фокус — бэкенд, интеграции, E2E, тестирование через LLM.
