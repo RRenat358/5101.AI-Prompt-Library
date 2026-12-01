@@ -32,6 +32,8 @@ description: |
 
 **Объектная модель — что чем управляет**
 - Pod — атомарная единица: один или несколько контейнеров с общим сетевым пространством. Эфемерен; напрямую создаётся редко.
+- Один workload — один объект: отдельный Deployment/StatefulSet на компонент;
+  смешение разных нагрузок в одном объекте — структурный риск управления и обновления.
 - Deployment — stateless-нагрузка: управляет ReplicaSet, который управляет подами; rolling update и откат.
 - StatefulSet — stateful-нагрузка: стабильные имена, порядок запуска и остановки, постоянные тома на реплику.
 - DaemonSet — по одному поду на узел: агенты, сборщики логов, сетевые компоненты.
@@ -77,6 +79,7 @@ description: |
 **Жизненный цикл и health**
 - Liveness — жив ли процесс; провал — перезапуск.
 - Readiness — готов ли принимать трафик; провал — вывод из балансировки без перезапуска.
+  Readiness — на все сервисы, принимающие трафик.
 - Startup — для медленно стартующих: блокирует liveness до успеха.
 - Graceful shutdown: SIGTERM → preStop hook → terminationGracePeriod → SIGKILL; приложение должно завершаться по SIGTERM.
 - terminationGracePeriodSeconds — время на завершение; слишком короткий — обрыв соединений.
@@ -92,16 +95,6 @@ description: |
 - Terminating stuck — finalizers, PDB, или узел недоступен.
 - DNS resolution failed — CoreDNS, NetworkPolicy, имя сервиса.
 - Диагностика по слоям: под (describe, logs) → сервис (endpoints) → ingress → сеть узла.
-
-**Best practices**
-- Всё — через манифесты, версионированные в Git.
-- Один workload — один Deployment/StatefulSet; не смешивать.
-- Ресурсы: requests и limits на все контейнеры; QoS — осознанно.
-- Health: readiness на все сервисы; liveness — только если перезапуск помогает.
-- Безопасность: non-root, read-only FS, минимальный RBAC, NetworkPolicy по умолчанию.
-- Тег образа — версия, не latest.
-- Namespace для изоляции сред и доменов; ResourceQuota на namespace.
-- PDB для критичных сервисов.
 
 ============================================================
 
