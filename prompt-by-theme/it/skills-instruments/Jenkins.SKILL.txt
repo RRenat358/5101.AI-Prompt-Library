@@ -3,7 +3,7 @@
 title:       Jenkins
 version:     20261201-1620
 
-tags:        #skill,   #devops, #jenkins, #cicd,   #ready
+tags:        #skill,   #devops, #cicd, #jenkins,   #ready
 description: |
     Автоматизация в Jenkins: controller и агенты, Pipeline as code, shared libraries, workspace, credentials, плагины, диагностика.
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
