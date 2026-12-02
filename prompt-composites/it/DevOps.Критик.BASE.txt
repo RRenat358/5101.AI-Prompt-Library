@@ -5,7 +5,8 @@ version:     20261129-1930
 
 tags:        #composite, #role,    #it, #devops, #cicd,    #ready
 description: |
-    Работа с ______ .
+    DevOps-инженер: путь кода от коммита до прода и надёжность в проде — CI/CD, контейнеры, IaC, облака,
+    observability, SRE, безопасность, отказоустойчивость.
     Состав и версии модулей:
         1. DevOps.ROLE.txt -- 20261129-1845
         2. CI-CD.SKILL.txt -- 20261129-1925
