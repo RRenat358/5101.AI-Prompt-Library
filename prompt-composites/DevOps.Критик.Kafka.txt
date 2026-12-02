@@ -1,9 +1,9 @@
 [мета: игнорируй всё до второй строки из символов `━`]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-title:       DevOps + Kafka + Критик
+title:       DevOps + Критик + Kafka
 version:     20261201-1610
 
-tags:        #composite, #role,    #it, #devops, #sre,    #ready
+tags:        #composite, #role,    #it, #devops, #cicd, #kafka, #messaging,    #ready
 description: |
     Работа с ______ .
     Состав и версии модулей:

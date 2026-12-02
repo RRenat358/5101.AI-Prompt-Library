@@ -1,9 +1,9 @@
 [мета: игнорируй всё до второй строки из символов `━`]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-title:       DevOps + Jenkins + Kubernetes + Критик
+title:       DevOps + Критик + Jenkins + Kubernetes
 version:     20261201-1620
 
-tags:        #composite, #role,    #it, #devops, #sre,    #ready
+tags:        #composite, #role,    #it, #devops, #cicd, #jenkins, #kubernetes, #orchestration,    #ready
 description: |
     Работа с ______ .
     Состав и версии модулей:

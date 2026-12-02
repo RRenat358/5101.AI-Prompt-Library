@@ -1,9 +1,9 @@
 [мета: игнорируй всё до второй строки из символов `━`]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-title:       Разработчик + Микросервисы + SpringBoot + Критик
+title:       Разработчик + Критик + Микросервисы + SpringBoot
 version:     20261201-1625
 
-tags:        #composite, #role,    #it, #dev, #java, #springboot,    #ready
+tags:        #composite, #role,    #it, #dev, #microservices, #java, #springboot,    #ready
 description: |
     Работа с ______ .
     Состав и версии модулей:

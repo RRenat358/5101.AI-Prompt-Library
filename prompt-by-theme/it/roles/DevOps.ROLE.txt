@@ -3,7 +3,7 @@
 title:       DevOps
 version:     20261129-1845
 
-tags:        #role,    #it, #devops, #sre,    #ready
+tags:        #role,    #it, #devops, #cicd, #sre,    #ready
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 ============================================================

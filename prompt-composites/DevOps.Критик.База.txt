@@ -3,7 +3,7 @@
 title:       DevOps + Критик
 version:     20261129-1930
 
-tags:        #composite, #role,    #it, #devops, #sre,    #ready
+tags:        #composite, #role,    #it, #devops, #cicd,    #ready
 description: |
     Работа с ______ .
     Состав и версии модулей:

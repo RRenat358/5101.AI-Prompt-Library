@@ -1,9 +1,9 @@
 [мета: игнорируй всё до второй строки из символов `━`]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-title:       Разработчик + Контейнеры + Kubernetes + Критик
+title:       Разработчик + Критик + Контейнеры + Kubernetes
 version:     20261201-1600
 
-tags:        #composite, #role,    #it, #dev,    #ready
+tags:        #composite, #role,    #it, #dev, #kubernetes, #orchestration,    #ready
 description: |
     Работа с ______ .
     Состав и версии модулей:
