@@ -1,7 +1,7 @@
 [мета: игнорируй всё до второй строки из символов `━`]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 title:       Медик + Критик
-version:     20261024-1810
+version:     20261204-1803
 
 tags:        #composite, #role,    #medic,    #testing, #ready
 description: |
