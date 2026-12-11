@@ -3,7 +3,7 @@
 title:       HR для Онбординга + Критик
 version:     20261207-1804
 
-tags:        #composite, #role,    #hr, #career, #onboarding,    #ready
+tags:        #composite, #role,    #hr, #onboarding,    #ready
 description: |
     Состав и версии модулей:
         1. HR.ROLE.txt -- 20261207-1804
